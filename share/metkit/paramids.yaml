@@ -20403,6 +20403,12 @@
 262149:
 - rsdos
 - Sea surface downward short-wave radiation flux
+262150:
+- qemp_ifs
+- Heat flux from E-P mass exchange seen by IFS (accumulated, positive downwards)
+262151:
+- avg_qemp_ifs
+- Time-mean heat flux from E-P mass exchange seen by IFS (positive downwards)
 262500:
 - so
 - Sea water practical salinity
